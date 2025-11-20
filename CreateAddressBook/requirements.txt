@@ -1,0 +1,6 @@
+fastapi==0.111.0
+uvicorn==0.30.0
+pydantic==2.6.0
+pydantic-settings==2.3.0
+sqlalchemy==2.0.29
+starlette==0.37.2
